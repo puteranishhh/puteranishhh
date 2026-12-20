@@ -24,6 +24,17 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 
 ---
 
+### 🌐 Languages
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/English-Fluent-1F6FEB?style=for-the-badge" alt="English" />
+<img src="https://img.shields.io/badge/Malay_(Bahasa_Melayu)-Native_/_Fluent-0D9488?style=for-the-badge" alt="Malay" />
+
+</div>
+
+---
+
 ### 🛠️ Technical Skills
 
 <div align="center">
@@ -54,10 +65,21 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 
 | Activity / Project | Summary | Tech / Focus | Status |
 | :--- | :--- | :--- | :--- |
+| **Assignment 2: SECP1513 Industry Talk Poster** | Poster & reflection on *"From Developer to CEO: The Perfect Blend of Technology and Business"* by Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (AR Mechatronics PLT, 26 Oct 2026) with team members Ang Yu Thung, Wang Can Jing, Omar Adel Ahmed Alabdi, and Muhammad Haimi Airil. | Tech & Business Strategy | Completed |
 | **Assignment 1: NALI 2026 Interview** | Conducted interviews and explored academic-industry innovation posters (*Learn2Unlock*, *Silat Sendeng Showcase*, *P.E.E.R. Video-Supported Learning*, *EQVS*, *Human-AI Storytelling*, and *Semiconductor IC Design*) at **NALI 2026** (UTM). | Research & Documentation | Completed |
 | **PC Assembly Lab (UTM)** | 6-person team teardown, reassembly, and boot verification of a desktop tower (PSU, RAM modules, HDD, CPU cooler, motherboard cabling) at **N28, Level 4, BK10** (4 Nov 2026). | Desktop Hardware & Diagnostics | Completed |
 | **C++ Academic Toolchain** | Coursework applications utilizing core libraries and `stdlib.h` system commands for dynamic console formatting. | C++ | In Progress |
 | **HI CYBER CON 2026 CTF** | Competed with **Team Kolners** (Zarfan Syamil & Muhammad Syahmi) in the Human-Led division—520th/723 division, 888th/1,119 global, 158 pts. | Offensive / Defensive Security | Completed |
+
+---
+
+### 📄 Assignment 2: Industry Talk Poster (SECP1513)
+
+<div align="center">
+  <img src="assignment2.pdf" width="85%" alt="SECP1513 Industry Talk 1 Poster" />
+</div>
+
+*(Export your PDF poster to `assignment2-industry-talk-poster.png` and upload it to your repo root—or `assets/` and update the `src` path—so GitHub renders it directly.)*
 
 ---
 
@@ -81,7 +103,7 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 
 <div align="center">
   <img src="pcAssembly1.jpg" width="48%" alt="PC Assembly Team" />
-   <img src="pcAssembly3.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="pcAssembly3.jpg" width="48%" alt="PC Assembly Team" />
   <img src="pcAssembly4.jpg" width="48%" alt="PC Assembly Team" />
   <img src="pcAssembly5.jpg" width="48%" alt="PC Assembly Team" />
   <img src="pcAssembly6.jpg" width="48%" alt="PC Assembly Team" />
