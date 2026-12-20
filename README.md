@@ -63,8 +63,12 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 ### 📸 PC Assembly Lab Gallery
 
 <div align="center">
-  <img src="assets/pc-assembly-team.jpg" width="48%" alt="PC Assembly Team" />
-  <img src="assets/pc-assembly-internals.jpg" width="48%" alt="PC Assembly Internals" />
+  <img src="pcAssembly1.jpg" width="48%" alt="PC Assembly Team" />
+ <img src="pcAssembly3.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="pcAssembly4.jpg" width="48%" alt="PC Assembly Team" />
+   <img src="pcAssembly5.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="pcAssembly6.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="pcAssembly2.jpg" width="48%" alt="PC Assembly Internals" />
 </div>
 
 *(Note: Swap `assets/pc-assembly-team.jpg` and `assets/pc-assembly-internals.jpg` for the exact filenames you uploaded if they're named differently.)*
