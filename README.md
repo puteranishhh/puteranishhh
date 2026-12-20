@@ -81,7 +81,7 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 
 <div align="center">
   <img src="pcAssembly1.jpg" width="48%" alt="PC Assembly Team" />
-   <img src="pcAssembly3jpg" width="48%" alt="PC Assembly Team" />
+   <img src="pcAssembly3.jpg" width="48%" alt="PC Assembly Team" />
   <img src="pcAssembly4.jpg" width="48%" alt="PC Assembly Team" />
   <img src="pcAssembly5.jpg" width="48%" alt="PC Assembly Team" />
   <img src="pcAssembly6.jpg" width="48%" alt="PC Assembly Team" />
