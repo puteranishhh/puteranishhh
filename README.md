@@ -71,8 +71,6 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
   <img src="pcAssembly2.jpg" width="48%" alt="PC Assembly Internals" />
 </div>
 
-*(Note: Swap `assets/pc-assembly-team.jpg` and `assets/pc-assembly-internals.jpg` for the exact filenames you uploaded if they're named differently.)*
-
 ---
 
 ### 🏆 Achievements
