@@ -14,13 +14,13 @@
 
 I am a Computer Science undergraduate specializing in **Computer Network and Security** with Honors at Universiti Teknologi Malaysia (UTM). My academic journey is driven by a deep commitment to family and a strong sense of personal accountability to succeed in the tech industry. I approach my work—whether it's formatting code or disassembling hardware—with strict attention to detail and precision.
 
-*   🎓 **Education:** 
-    *   B.Sc. Computer Science (Computer Network and Security), Universiti Teknologi Malaysia (UTM)
-    *   Foundation in Engineering and Technology, Kolej MARA Kuala Nerang
-    *   Secondary Education, Sekolah Menengah Sains Kepala Batas
-*   🔭 **Currently Focus:** Deepening my knowledge in cybersecurity frameworks and low-level hardware interactions.
-*   🌍 **Location:** Seri Kembangan, Selangor, Malaysia.
-*   ⚡ **Fun Fact:** Outside of academia, I maintain a disciplined 4-day weight training split and enjoy strategy games like Pokémon Brick Bronze and Mobile Legends.
+* 🎓 **Education:**
+  * B.Sc. Computer Science (Computer Network and Security), Universiti Teknologi Malaysia (UTM)
+  * Foundation in Engineering and Technology, Kolej MARA Kuala Nerang
+  * Secondary Education, Sekolah Menengah Sains Kepala Batas
+* 🔭 **Currently Focus:** Deepening my knowledge in cybersecurity frameworks, CTF competitions, and low-level hardware interactions.
+* 🌍 **Location:** Seri Kembangan, Selangor, Malaysia.
+* ⚡ **Fun Fact:** Outside of academia, I maintain a disciplined 4-day weight training split and enjoy strategy games like Pokémon Brick Bronze and Mobile Legends.
 
 ---
 
@@ -44,26 +44,27 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 
 ### 🔬 Research Interests
 
-*   **Cybersecurity & Threat Mitigation:** Building a robust foundation to protect modern digital infrastructures.
-*   **Hardware-Software Interfacing:** Understanding the physical layer of computing, from BIOS boot sequences to chassis assembly.
-*   **System Optimization:** Writing efficient, precise code (utilizing core libraries like `<iostream>`, `<iomanip>`, and `<string>`) to manage console outputs and system-level commands.
+* **Cybersecurity & Threat Mitigation:** Building a robust foundation to protect modern digital infrastructures.
+* **Hardware-Software Interfacing:** Understanding the physical layer of computing, from BIOS boot sequences to chassis assembly.
+* **System Optimization:** Writing efficient, precise code (utilizing core libraries like `<iostream>`, `<iomanip>`, and `<string>`) to manage console outputs and system-level commands.
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Projects & Lab Activities
 
-| Project Name | Description | Tech Stack | Link |
+| Activity / Project | Summary | Tech / Focus | Status |
 | :--- | :--- | :--- | :--- |
-| **C++ Academic Toolchain** | Coursework applications utilizing core libraries and `stdlib.h` system commands for dynamic console formatting. | C++ | `[Link Placeholder]` |
-| **Hardware Boot Test** | Collaborative lab practical involving full teardown, reassembly, and successful boot testing of a desktop chassis. | Hardware | `[Link Placeholder]` |
-| **[Project Title Placeholder]** | *[Brief description of a future network security or coding project]* | `[Tech Placeholder]` | `[Link Placeholder]` |
+| **PC Assembly Lab (UTM)** | 6-person team teardown, reassembly, and boot verification of a desktop tower (PSU, RAM modules, HDD, CPU cooler, motherboard cabling) at **N28, Level 4, BK10** (4 Nov 2026). | Desktop Hardware & Diagnostics | Completed |
+| **C++ Academic Toolchain** | Coursework applications utilizing core libraries and `stdlib.h` system commands for dynamic console formatting. | C++ | In Progress |
+| **HI CYBER CON 2026 CTF** | Competed with **Team Kolners** (Zarfan Syamil & Muhammad Syahmi) in the Human-Led division—520th/723 division, 888th/1,119 global, 158 pts. | Offensive / Defensive Security | Completed |
 
 ---
 
 ### 🏆 Achievements
 
-*   **Hardware Mastery:** Successfully executed a full step-by-step disassembly, reassembly, and live boot test of a desktop computer chassis during a UTM practical lab session (November 2026).
-*   **Academic Excellence:** Achieved 5A, 1A-, 2B+, and 1C+ in SPM at Sekolah Menengah Sains Kepala Batas, securing a spot in the MARA Engineering and Technology foundation program.
+* **Hardware Lab Execution:** Completed full disassembly, reassembly, and live POST/boot verification during the UTM PC Assembly Lab (November 2026).
+* **International CTF Participation:** Represented **Team Kolners** at HI CYBER CON 2026 (30 Oct – 1 Nov 2026, Validation ID: `HICC26-HZJZ-23KE-0250-YSVB`).
+* **Academic Excellence:** Achieved 5A, 1A-, 2B+, and 1C+ in SPM at Sekolah Menengah Sains Kepala Batas, securing admission to the MARA Engineering and Technology foundation program.
 
 ---
 
