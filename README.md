@@ -14,13 +14,13 @@
 
 I am a Computer Science undergraduate specializing in **Computer Network and Security** with Honors at Universiti Teknologi Malaysia (UTM). My academic journey is driven by a deep commitment to family and a strong sense of personal accountability to succeed in the tech industry. I approach my work—whether it's formatting code or disassembling hardware—with strict attention to detail and precision.
 
-* 🎓 **Education:**
-  * B.Sc. Computer Science (Computer Network and Security), Universiti Teknologi Malaysia (UTM)
-  * Foundation in Engineering and Technology, Kolej MARA Kuala Nerang
-  * Secondary Education, Sekolah Menengah Sains Kepala Batas
-* 🔭 **Current Focus:** Deepening my knowledge in cybersecurity frameworks, CTF competitions, and low-level hardware interactions.
-* 🌍 **Location:** Seri Kembangan, Selangor, Malaysia.
-* ⚡ **Fun Fact:** Outside of academia, I maintain a disciplined 4-day weight training split and enjoy strategy games like Pokémon Brick Bronze and Mobile Legends.
+- 🎓 **Education:**
+  - B.Sc. Computer Science (Computer Network and Security), Universiti Teknologi Malaysia (UTM)
+  - Foundation in Engineering and Technology, Kolej MARA Kuala Nerang
+  - Secondary Education, Sekolah Menengah Sains Kepala Batas
+- 🔭 **Current Focus:** Deepening my knowledge in cybersecurity frameworks, CTF competitions, and low-level hardware interactions.
+- 🌍 **Location:** Seri Kembangan, Selangor, Malaysia.
+- ⚡ **Fun Fact:** Outside of academia, I maintain a disciplined 4-day weight training split and enjoy strategy games like Pokémon Brick Bronze and Mobile Legends.
 
 ---
 
@@ -44,9 +44,9 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 
 ### 🔬 Research Interests
 
-* **Cybersecurity & Threat Mitigation:** Building a robust foundation to protect modern digital infrastructures.
-* **Hardware-Software Interfacing:** Understanding the physical layer of computing, from BIOS boot sequences to chassis assembly.
-* **System Optimization:** Writing efficient, precise code (utilizing core libraries like `<iostream>`, `<iomanip>`, and `<string>`) to manage console outputs and system-level commands.
+- **Cybersecurity & Threat Mitigation:** Building a robust foundation to protect modern digital infrastructures.
+- **Hardware-Software Interfacing:** Understanding the physical layer of computing, from BIOS boot sequences to chassis assembly.
+- **System Optimization:** Writing efficient, precise code (utilizing core libraries like `<iostream>`, `<iomanip>`, and `<string>`) to manage console outputs and system-level commands.
 
 ---
 
@@ -54,30 +54,47 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 
 | Activity / Project | Summary | Tech / Focus | Status |
 | :--- | :--- | :--- | :--- |
+| **Assignment 1: NALI 2026 Interview** | Conducted interviews and explored academic-industry innovation posters (*Learn2Unlock*, *Silat Sendeng Showcase*, *P.E.E.R. Video-Supported Learning*, *EQVS*, *Human-AI Storytelling*, and *Semiconductor IC Design*) at **NALI 2026** (UTM). | Research & Documentation | Completed |
 | **PC Assembly Lab (UTM)** | 6-person team teardown, reassembly, and boot verification of a desktop tower (PSU, RAM modules, HDD, CPU cooler, motherboard cabling) at **N28, Level 4, BK10** (4 Nov 2026). | Desktop Hardware & Diagnostics | Completed |
 | **C++ Academic Toolchain** | Coursework applications utilizing core libraries and `stdlib.h` system commands for dynamic console formatting. | C++ | In Progress |
 | **HI CYBER CON 2026 CTF** | Competed with **Team Kolners** (Zarfan Syamil & Muhammad Syahmi) in the Human-Led division—520th/723 division, 888th/1,119 global, 158 pts. | Offensive / Defensive Security | Completed |
 
 ---
 
+### 📸 Assignment 1: NALI 2026 Interview Gallery
+
+<div align="center">
+  <img src="assets/assignment1.1.jpg" width="31%" alt="NALI 2026 Poster 1" />
+  <img src="assets/assignment1.2.jpg" width="31%" alt="NALI 2026 Poster 2" />
+  <img src="assets/assignment1.3.jpg" width="31%" alt="NALI 2026 Poster 3" />
+  <br><br>
+  <img src="assets/assignment1.4.jpg" width="31%" alt="NALI 2026 Poster 4" />
+  <img src="assets/assignment1.5.jpg" width="31%" alt="NALI 2026 Poster 5" />
+  <img src="assets/assignment1.6.jpg" width="31%" alt="NALI 2026 Poster 6" />
+  <br><br>
+  <img src="assets/assignment1.7.jpg" width="96%" alt="NALI 2026 Group Photo" />
+</div>
+
+---
+
 ### 📸 PC Assembly Lab Gallery
 
 <div align="center">
-  <img src="pcAssembly1.jpg" width="48%" alt="PC Assembly Team" />
- <img src="pcAssembly3.jpg" width="48%" alt="PC Assembly Team" />
-  <img src="pcAssembly4.jpg" width="48%" alt="PC Assembly Team" />
-   <img src="pcAssembly5.jpg" width="48%" alt="PC Assembly Team" />
-  <img src="pcAssembly6.jpg" width="48%" alt="PC Assembly Team" />
-  <img src="pcAssembly2.jpg" width="48%" alt="PC Assembly Internals" />
+  <img src="assets/pcAssembly1.jpg" width="48%" alt="PC Assembly Team" />
+   <img src="assets/pcAssembly3jpg" width="48%" alt="PC Assembly Team" />
+  <img src="assets/pcAssembly4.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="assets/pcAssembly5.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="assets/pcAssembly6.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="assets/pcAssembly2.jpg" width="48%" alt="PC Assembly Internals" />
 </div>
 
 ---
 
 ### 🏆 Achievements
 
-* **Hardware Lab Execution:** Completed full disassembly, reassembly, and live POST/boot verification during the UTM PC Assembly Lab (November 2026).
-* **International CTF Participation:** Represented **Team Kolners** at HI CYBER CON 2026 (30 Oct – 1 Nov 2026, Validation ID: `HICC26-HZJZ-23KE-0250-YSVB`).
-* **Academic Excellence:** Achieved 5A, 1A-, 2B+, and 1C+ in SPM at Sekolah Menengah Sains Kepala Batas, securing admission to the MARA Engineering and Technology foundation program.
+- **Hardware Lab Execution:** Completed full disassembly, reassembly, and live POST/boot verification during the UTM PC Assembly Lab (November 2026).
+- **International CTF Participation:** Represented **Team Kolners** at HI CYBER CON 2026 (30 Oct – 1 Nov 2026, Validation ID: `HICC26-HZJZ-23KE-0250-YSVB`).
+- **Academic Excellence:** Achieved 5A, 1A-, 2B+, and 1C+ in SPM at Sekolah Menengah Sains Kepala Batas, securing admission to the MARA Engineering and Technology foundation program.
 
 ---
 
@@ -92,17 +109,15 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
   </a>
 </div>
 
-*(Please replace `YOUR_GITHUB_USERNAME` in the URLs above with your actual GitHub username.)*
-
 ---
 
 ### 📫 Contact Information
 
 <div align="center">
-  <a href="mailto:pdidanish@gmail.com]">
+  <a href="mailto:pdidanish@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/[www.linkedin.com/in/putera-danish-imran-b7a870379]">
+  <a href="https://www.linkedin.com/in/putera-danish-imran-b7a870379">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
