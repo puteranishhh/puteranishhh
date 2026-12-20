@@ -18,7 +18,7 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
   * B.Sc. Computer Science (Computer Network and Security), Universiti Teknologi Malaysia (UTM)
   * Foundation in Engineering and Technology, Kolej MARA Kuala Nerang
   * Secondary Education, Sekolah Menengah Sains Kepala Batas
-* 🔭 **Currently Focus:** Deepening my knowledge in cybersecurity frameworks, CTF competitions, and low-level hardware interactions.
+* 🔭 **Current Focus:** Deepening my knowledge in cybersecurity frameworks, CTF competitions, and low-level hardware interactions.
 * 🌍 **Location:** Seri Kembangan, Selangor, Malaysia.
 * ⚡ **Fun Fact:** Outside of academia, I maintain a disciplined 4-day weight training split and enjoy strategy games like Pokémon Brick Bronze and Mobile Legends.
 
@@ -60,6 +60,17 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 
 ---
 
+### 📸 PC Assembly Lab Gallery
+
+<div align="center">
+  <img src="assets/pc-assembly-team.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="assets/pc-assembly-internals.jpg" width="48%" alt="PC Assembly Internals" />
+</div>
+
+*(Note: Swap `assets/pc-assembly-team.jpg` and `assets/pc-assembly-internals.jpg` for the exact filenames you uploaded if they're named differently.)*
+
+---
+
 ### 🏆 Achievements
 
 * **Hardware Lab Execution:** Completed full disassembly, reassembly, and live POST/boot verification during the UTM PC Assembly Lab (November 2026).
@@ -72,10 +83,10 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 
 <div align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=puteranishhh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=puteranishhh&layout=compact&theme=tokyonight" alt="Top Languages" />
   </a>
 </div>
 
@@ -86,10 +97,10 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 ### 📫 Contact Information
 
 <div align="center">
-  <a href="mailto:[Your_Email_Address]">
+  <a href="mailto:pdidanish@gmail.com]">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/[Your_LinkedIn_Profile]">
+  <a href="https://linkedin.com/in/[www.linkedin.com/in/putera-danish-imran-b7a870379]">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
