@@ -76,7 +76,7 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 ### 📄 Assignment 2: Industry Talk Poster (SECP1513)
 
 <div align="center">
-  <img src="assignment2.pdf" width="85%" alt="SECP1513 Industry Talk 1 Poster" />
+  <img src="TIS_Industry_Talk_Poster.jpg" width="85%" alt="SECP1513 Industry Talk 1 Poster" />
 </div>
 
 *(Export your PDF poster to `assignment2-industry-talk-poster.png` and upload it to your repo root—or `assets/` and update the `src` path—so GitHub renders it directly.)*
