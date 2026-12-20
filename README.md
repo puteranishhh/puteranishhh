@@ -64,15 +64,15 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 ### 📸 Assignment 1: NALI 2026 Interview Gallery
 
 <div align="center">
-  <img src="assets/assignment1.1.jpg" width="31%" alt="NALI 2026 Poster 1" />
-  <img src="assets/assignment1.2.jpg" width="31%" alt="NALI 2026 Poster 2" />
-  <img src="assets/assignment1.3.jpg" width="31%" alt="NALI 2026 Poster 3" />
+  <img src="assignment1.1.jpg" width="31%" alt="NALI 2026 Poster 1" />
+  <img src="assignment1.2.jpg" width="31%" alt="NALI 2026 Poster 2" />
+  <img src="assignment1.3.jpg" width="31%" alt="NALI 2026 Poster 3" />
   <br><br>
-  <img src="assets/assignment1.4.jpg" width="31%" alt="NALI 2026 Poster 4" />
-  <img src="assets/assignment1.5.jpg" width="31%" alt="NALI 2026 Poster 5" />
-  <img src="assets/assignment1.6.jpg" width="31%" alt="NALI 2026 Poster 6" />
+  <img src="assignment1.4.jpg" width="31%" alt="NALI 2026 Poster 4" />
+  <img src="assignment1.5.jpg" width="31%" alt="NALI 2026 Poster 5" />
+  <img src="assignment1.6.jpg" width="31%" alt="NALI 2026 Poster 6" />
   <br><br>
-  <img src="assets/assignment1.7.jpg" width="96%" alt="NALI 2026 Group Photo" />
+  <img src="assignment1.7.jpg" width="96%" alt="NALI 2026 Group Photo" />
 </div>
 
 ---
@@ -80,12 +80,12 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 ### 📸 PC Assembly Lab Gallery
 
 <div align="center">
-  <img src="assets/pcAssembly1.jpg" width="48%" alt="PC Assembly Team" />
-   <img src="assets/pcAssembly3jpg" width="48%" alt="PC Assembly Team" />
-  <img src="assets/pcAssembly4.jpg" width="48%" alt="PC Assembly Team" />
-  <img src="assets/pcAssembly5.jpg" width="48%" alt="PC Assembly Team" />
-  <img src="assets/pcAssembly6.jpg" width="48%" alt="PC Assembly Team" />
-  <img src="assets/pcAssembly2.jpg" width="48%" alt="PC Assembly Internals" />
+  <img src="pcAssembly1.jpg" width="48%" alt="PC Assembly Team" />
+   <img src="pcAssembly3jpg" width="48%" alt="PC Assembly Team" />
+  <img src="pcAssembly4.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="pcAssembly5.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="pcAssembly6.jpg" width="48%" alt="PC Assembly Team" />
+  <img src="pcAssembly2.jpg" width="48%" alt="PC Assembly Internals" />
 </div>
 
 ---
