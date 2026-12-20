@@ -19,6 +19,7 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
   - Foundation in Engineering and Technology, Kolej MARA Kuala Nerang
   - Secondary Education, Sekolah Menengah Sains Kepala Batas
 - 🔭 **Current Focus:** Deepening my knowledge in cybersecurity frameworks, CTF competitions, and low-level hardware interactions.
+- 🗣️ **Primary Languages:** Malay (Bahasa Melayu) & English.
 - 🌍 **Location:** Seri Kembangan, Selangor, Malaysia.
 - ⚡ **Fun Fact:** Outside of academia, I maintain a disciplined 4-day weight training split and enjoy strategy games like Pokémon Brick Bronze and Mobile Legends.
 
@@ -28,8 +29,8 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/English-Fluent-1F6FEB?style=for-the-badge" alt="English" />
-<img src="https://img.shields.io/badge/Malay_(Bahasa_Melayu)-Native_/_Fluent-0D9488?style=for-the-badge" alt="Malay" />
+<img src="https://img.shields.io/badge/Malay_(Bahasa_Melayu)-Native_/_Primary-0D9488?style=for-the-badge" alt="Malay" />
+<img src="https://img.shields.io/badge/English-Fluent_/_Working-1F6FEB?style=for-the-badge" alt="English" />
 
 </div>
 
@@ -78,6 +79,7 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 <div align="center">
   <img src="TIS_Industry_Talk_Poster.jpg" width="85%" alt="SECP1513 Industry Talk 1 Poster" />
 </div>
+
 ---
 
 ### 📸 Assignment 1: NALI 2026 Interview Gallery
