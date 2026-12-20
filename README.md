@@ -78,9 +78,6 @@ I am a Computer Science undergraduate specializing in **Computer Network and Sec
 <div align="center">
   <img src="TIS_Industry_Talk_Poster.jpg" width="85%" alt="SECP1513 Industry Talk 1 Poster" />
 </div>
-
-*(Export your PDF poster to `assignment2-industry-talk-poster.png` and upload it to your repo root—or `assets/` and update the `src` path—so GitHub renders it directly.)*
-
 ---
 
 ### 📸 Assignment 1: NALI 2026 Interview Gallery
